@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #F8FAFC;
+    min-height: 100vh;
+    padding: 50px;
+    color: #111827;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+p {
+    font-size: 16px;
+    color: #6B7280;
+    margin-bottom: 30px;
+}
+
+b {
+    color: #111827;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+li a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    transition: 0.2s;
+    font-weight: 500;
+}
+
+/* Manajemen Barang */
+li:first-child a {
+    background: #2563EB;
+    color: white;
+}
+
+li:first-child a:hover {
+    background: #1D4ED8;
+}
+
+/* Logout */
+li:last-child a {
+    background: #EF4444;
+    color: white;
+}
+
+li:last-child a:hover {
+    background: #DC2626;
+}

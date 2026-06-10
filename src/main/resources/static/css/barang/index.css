@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #F8FAFC;
+    padding: 40px;
+    color: #111827;
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* Tombol atas */
+body > a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-bottom: 25px;
+    transition: 0.2s;
+    font-weight: 500;
+}
+
+/* Dashboard */
+body > a:nth-of-type(1) {
+    background: #E5E7EB;
+    color: #111827;
+}
+
+body > a:nth-of-type(1):hover {
+    background: #D1D5DB;
+}
+
+/* Tambah Barang */
+body > a:nth-of-type(2) {
+    background: #2563EB;
+    color: white;
+}
+
+body > a:nth-of-type(2):hover {
+    background: #1D4ED8;
+}
+
+/* Logout */
+body > a:nth-of-type(3) {
+    background: #EF4444;
+    color: white;
+}
+
+body > a:nth-of-type(3):hover {
+    background: #DC2626;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+th {
+    background: #F3F4F6;
+    color: #111827;
+    text-align: left;
+    padding: 15px;
+    font-weight: 600;
+}
+
+td {
+    padding: 15px;
+    border-top: 1px solid #E5E7EB;
+}
+
+tr:hover td {
+    background: #F9FAFB;
+}
+
+/* Link aksi */
+td a {
+    text-decoration: none;
+    font-weight: 500;
+}
+
+td a:first-child {
+    color: #2563EB;
+}
+
+td a:last-child {
+    color: #EF4444;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
